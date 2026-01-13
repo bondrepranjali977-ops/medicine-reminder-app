@@ -1,2 +1,3 @@
-# medicine-reminder-app
-Medicine Reminder Flutter App
+# medicine_prj
+
+A new Flutter project.
